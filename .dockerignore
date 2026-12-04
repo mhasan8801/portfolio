@@ -3,4 +3,8 @@
 .next
 node_modules
 .idea
-.env.local
+.env.local.env
+.env.*
+.vscode
+Dockerfile
+docker-compose.yml
